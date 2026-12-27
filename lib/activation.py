@@ -20,7 +20,7 @@ class Tanh:
 class Linear:
     def forward(self,z):
         return z
-    def backward(selff,grad):
+    def backward(self,grad):
         return grad
 
 def get_activation(name):

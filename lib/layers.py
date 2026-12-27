@@ -27,3 +27,5 @@ class Dense:
         self.weight_grad= self.batch.T@activ_grad
         self.bias_grad=np.sum(activ_grad,axis=0)
         return activ_grad@self.weights.T
+    def params(self):
+        return [[self.weights,self.weight_grad],[self.bias,self.bias_grad]]
